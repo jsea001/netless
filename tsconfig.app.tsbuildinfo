@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/crypto.ts","./src/main.tsx","./src/qrcode.d.ts","./src/registersw.ts","./src/relay.ts","./src/vite-env.d.ts","./src/webrtc.ts","./src/components/chatscreen.tsx","./src/components/connectionscreen.tsx","./src/components/welcomescreen.tsx","./src/plugins/localtransport.ts"],"version":"5.9.3"}
